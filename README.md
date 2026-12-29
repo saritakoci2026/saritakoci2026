@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Main.webp" width="100%" alt="Sarita Koci - Economic Informatics"/>
+<img src="Main.png" width="100%" alt="Sarita Koci - Economic Informatics"/>
 
 <br/>
 
