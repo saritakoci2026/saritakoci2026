@@ -1,194 +1,171 @@
- <div align="center">
-
-<img src="sarita-banner.png" width="100%" alt="Sarita Koci - Economic Informatics"/>
-
-<br/>
-
-<sub>ECONOMICS &nbsp; × &nbsp; DATA &nbsp; × &nbsp; TECHNOLOGY</sub>
-
-# SARITA KOCI
-
-### Where business meets data and technology.
-
-*Turning information into insights. Turning insights into better decisions.*
-
-<br/>
-
-<a href="https://github.com/saritakoci2026?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-153D2B?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 01 / THE PERSPECTIVE
-
-I see data as more than numbers. It is a way to understand patterns, explore business questions and discover opportunities.
-
-As an **Economic Informatics student**, I am interested in the intersection of economics, analytical thinking and technology.
-
-My focus is on learning how data can support meaningful decisions and solve real-world problems.
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### BUSINESS
-
-Understanding business questions and economic relationships.
-
-</td>
-<td width="33%" align="center">
-
-### DATA
-
-Exploring patterns, statistics and meaningful insights.
-
-</td>
-<td width="33%" align="center">
-
-### TECHNOLOGY
-
-Using programming and machine learning to solve problems.
-
-</td>
-</tr>
-</table>
-
----
-
-## 02 / SELECTED WORK
-
-<sub>A COLLECTION OF PROJECTS, EXPERIMENTS AND ANALYTICAL THINKING</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 — California Housing
-
-**Predictive Modelling & Model Evaluation**
-
-Evaluating regression performance using housing data, MAE, baseline comparison and bootstrap confidence intervals.
-
-**Focus:** Python · Regression · Model Evaluation
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — Unsupervised Learning
-
-**Ten Digits or Fewer**
-
-Exploring handwritten digit data through dimensionality reduction, clustering and cluster evaluation.
-
-**Focus:** PCA · K-Means · Clustering
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 — Machine Learning
-
-**Holberton School Coursework**
-
-Practical implementations of machine learning algorithms, including clustering and Gaussian Mixture Models.
-
-**Focus:** Python · NumPy · Scikit-learn
-
-<a href="https://github.com/saritakoci2026/holbertonschool-machine_learning">EXPLORE REPOSITORY ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 04 — Data Preparation & Visualization
-
-**Customer Churn Analysis**
-
-Exploring customer churn through data preparation, statistical testing and visual analysis.
-
-**Focus:** Pandas · Statistics · Visualization
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / THE TOOLKIT
-
-**PROGRAMMING & DATA**
-
-<p>
-<img src="https://img.shields.io/badge/Python-10251D?style=for-the-badge&logo=python&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/NumPy-10251D?style=for-the-badge&logo=numpy&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/Pandas-10251D?style=for-the-badge&logo=pandas&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/SQL-10251D?style=for-the-badge&logo=postgresql&logoColor=75D6A0"/>
-</p>
-
-**MACHINE LEARNING & ANALYTICS**
-
-<p>
-<img src="https://img.shields.io/badge/Scikit--learn-10251D?style=for-the-badge&logo=scikitlearn&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/Matplotlib-10251D?style=for-the-badge&logo=plotly&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/Jupyter-10251D?style=for-the-badge&logo=jupyter&logoColor=75D6A0"/>
-</p>
-
-**TOOLS**
-
-<p>
-<img src="https://img.shields.io/badge/Git-10251D?style=for-the-badge&logo=git&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/GitHub-10251D?style=for-the-badge&logo=github&logoColor=75D6A0"/>
-<img src="https://img.shields.io/badge/VS_Code-10251D?style=for-the-badge&logo=visualstudiocode&logoColor=75D6A0"/>
-</p>
-
----
-
-## 04 / GITHUB ACTIVITY
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=saritakoci2026&show_icons=true&hide_border=true&bg_color=0D1712&title_color=75D6A0&icon_color=75D6A0&text_color=E8EEE9" width="90%"/>
+<img src="Main.webp" width="100%" alt="Sarita Koci - Economic Informatics"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saritakoci2026&layout=compact&hide_border=true&bg_color=0D1712&title_color=75D6A0&text_color=E8EEE9"/>
+<img src="https://img.shields.io/badge/ECONOMICS-F8E8E8?style=flat-square&labelColor=F8E8E8&color=F8E8E8" />
+<img src="https://img.shields.io/badge/DATA-E5DFF5?style=flat-square&labelColor=E5DFF5&color=E5DFF5" />
+<img src="https://img.shields.io/badge/TECHNOLOGY-DDF0E7?style=flat-square&labelColor=DDF0E7&color=DDF0E7" />
 
-</div>
+<br/><br/>
 
----
+# ✿ SARITA KOCI
 
-## 05 / BEYOND THE SCREEN
+### Economics meets data, creativity & technology.
 
-**EDUCATION**
+*Exploring data. Finding patterns. Creating meaningful insights.*
 
-Economic Informatics  
-Metropolitan University of Tirana
+<br/>
 
-**CURRENTLY EXPLORING**
-
-Data Analysis · Statistics · Machine Learning · Business Intelligence
-
-**LANGUAGES**
-
-Albanian — Native · English — B2
-
----
-
-<div align="center">
-
-## LET'S CONNECT
-
-<a href="https://github.com/saritakoci2026">
-<img src="https://img.shields.io/badge/GitHub-153D2B?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="#my-world">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORLD-E8DDF8?style=for-the-badge&logo=github&logoColor=594A70" alt="Explore my world"/>
 </a>
 
 <br/><br/>
 
-<sub>CURIOUS MIND. ANALYTICAL THINKING. CREATIVE SOLUTIONS.</sub>
+</div>
 
-### ECONOMICS × DATA × TECHNOLOGY
+---
+
+<div align="center">
+
+## ♡ A LITTLE ABOUT ME
+
+</div>
+
+Hello! I'm an **Economic Informatics student** with a growing passion for data, technology, and analytical thinking.
+
+I love exploring datasets, discovering patterns, understanding how information works, and using technology to solve problems.
+
+I believe that the best insights happen where **business, mathematics, and technology** come together.
+
+<br/>
+
+<div align="center">
+
+| 🌷 BUSINESS | 💜 DATA | 🌿 TECHNOLOGY |
+|:---:|:---:|:---:|
+| Understanding problems | Finding patterns | Building solutions |
+| Better decisions | Statistical thinking | Machine learning |
+
+</div>
+
+---
+
+<div align="center">
+
+## ✧ MY WORLD OF PROJECTS
+
+*Things I've explored, built, and learned along the way.*
+
+</div>
+
+### 🌸 01. Machine Learning & Clustering
+
+Exploring unsupervised learning algorithms and discovering hidden structures in datasets.
+
+`K-Means` `GMM` `PCA` `Agglomerative Clustering`
+
+[View my Machine Learning repository →](https://github.com/saritakoci2026/holbertonschool-machine_learning)
+
+### 🪻 02. Modern AI
+
+Practical exercises in data preparation, dimensionality reduction, and machine learning.
+
+`Python` `NumPy` `Pandas` `Scikit-learn`
+
+[View my Modern AI repository →](https://github.com/saritakoci2026/holbertonschool-modern_ai)
+
+### 🍑 03. Ten Digits or Fewer
+
+A collaborative unsupervised learning project exploring digit data, clustering, and dimensionality reduction.
+
+`Data Exploration` `Clustering` `Feature Analysis` `Silhouette Score`
+
+---
+
+<div align="center">
+
+## ♡ MY TOOLBOX
+
+*The tools I use to turn ideas into insights.*
+
+<br/>
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Programming tools"/>
+
+<br/><br/>
+
+### Data Science & Machine Learning
+
+<img src="https://img.shields.io/badge/NumPy-E5DFF5?style=for-the-badge&logo=numpy&logoColor=594A70"/>
+<img src="https://img.shields.io/badge/Pandas-DDF0E7?style=for-the-badge&logo=pandas&logoColor=365B4A"/>
+<img src="https://img.shields.io/badge/Scikit--learn-FBE8D5?style=for-the-badge&logo=scikitlearn&logoColor=80552E"/>
+<img src="https://img.shields.io/badge/Matplotlib-F8E3E8?style=for-the-badge&logo=python&logoColor=80505A"/>
+<img src="https://img.shields.io/badge/Jupyter-EFE2D8?style=for-the-badge&logo=jupyter&logoColor=80552E"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌼 WHAT I'M INTERESTED IN
+
+</div>
+
+- Data Analytics & Business Intelligence
+- Statistics and Exploratory Data Analysis
+- Machine Learning & Artificial Intelligence
+- Data Visualization
+- Business insights through data
+
+---
+
+<div align="center">
+
+## 🌷 THE FOUNDATION
+
+**Economic Informatics**
+
+Metropolitan University of Tirana
+
+Combining economics, information systems, data analysis, and technology.
+
+<br/>
+
+| LANGUAGE | LEVEL |
+|:---:|:---:|
+| Albanian | Native |
+| English | B2 |
+
+</div>
+
+---
+
+<div align="center">
+
+## 💜 MY GITHUB CORNER
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=saritakoci2026&show_icons=true&hide_border=true&bg_color=FFF8FC&title_color=9B7EAF&icon_color=C99BB6&text_color=65576D&rank_icon=github" alt="GitHub statistics"/>
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saritakoci2026&layout=compact&hide_border=true&bg_color=FFF8FC&title_color=9B7EAF&text_color=65576D" alt="Most used languages"/>
+
+<br/><br/>
+
+### Let's create something meaningful! ♡
+
+<a href="https://github.com/saritakoci2026">
+  <img src="https://img.shields.io/badge/Find_me_on_GitHub-E8DDF8?style=for-the-badge&logo=github&logoColor=594A70"/>
+</a>
+
+<br/><br/>
+
+<sub>Made with ♡ · Sarita Koci · 2026</sub>
 
 </div>
